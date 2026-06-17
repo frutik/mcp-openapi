@@ -15,7 +15,7 @@ dependencies = [
     "mcp @ git+https://github.com/ylassoued/python-sdk.git@ylassoued/feat-request",
     "pyyaml>=6.0.2",
     "requests>=2.32.3",
-    "starlette>=0.46.1",
+    "starlette>=1.3.1",
     "watchdog>=3.0.0",
 ]
 
